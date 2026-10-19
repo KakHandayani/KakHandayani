@@ -1,5 +1,5 @@
 # 💫 About Me:
-Student at Telkom University Purwokerto<br>Just an ordinary citizen<br>Rarely uses GitHub<br>Learning the Golang programming language<br>Active on Discord<br>Playing games? Of course!
+Student at Telkom University Purwokerto<br>Just an ordinary citizen<br>Rarely uses GitHub<br>Learning the C++ programming language<br>Active on Discord<br>Playing games? Of course!
 
 
 ## 🌐 Socials:
